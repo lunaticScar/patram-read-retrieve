@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Secrets & local config
+.env
+*.pem
+*.key
+
+# Large temporary archives & duplicate extracted folders
+*.zip
+results/patram_kaggle_results/
+
+# Runtime generated artifacts (app.py regenerates sample images/indexes automatically)
+artifacts/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/

@@ -1,0 +1,9 @@
+# Lightweight dependencies for fast Streamlit Community Cloud deployment (interactive --mock demo)
+# For full GPU benchmarking, use requirements.txt
+streamlit>=1.36.0
+pyyaml>=6.0
+numpy>=1.26
+pandas>=2.1
+pillow>=10.0
+scikit-learn>=1.4
+pydantic>=2.5

@@ -1,0 +1,36 @@
+# Core dependencies
+pyyaml>=6.0
+numpy>=1.26
+pandas>=2.1
+pillow>=10.0
+scikit-learn>=1.4
+pydantic>=2.5
+
+# PDF & Baseline OCR
+PyMuPDF>=1.24
+pytesseract>=0.3.10
+
+# Retrieval & Reranking
+faiss-cpu>=1.8.0
+rank-bm25>=0.2.2
+sentence-transformers>=3.0.0
+
+# Demo UI
+streamlit>=1.36.0
+
+# Optional: GPU inference for bharatgenai/Patram1.5-7B (Colab / 24GB+ VRAM)
+# torch>=2.3.0
+# transformers>=4.44.0
+# accelerate>=0.33.0
+# vllm>=0.6.0
+# qwen-vl-utils>=0.0.8
+
+# Optional: Layout detection for cropped mode
+# doclayout-yolo>=0.0.2
+# surya-ocr>=0.6.0
+# opencv-python-headless>=4.9.0
+
+# Optional: Accurate token counting & Hindi-English translation
+# tiktoken>=0.7.0
+# deep-translator>=1.11.4
+# reportlab>=4.1.0

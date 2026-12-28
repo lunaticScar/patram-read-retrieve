@@ -1,0 +1,80 @@
+# Patram 1.5 "Read, Then Retrieve" — Experiment Configuration
+# Every architectural decision & winning feature is toggleable here and via CLI flags.
+
+project:
+  name: patram-read-retrieve
+  data_dir: data
+  sample_docs_dir: data/sample_docs
+  eval_sets_dir: data/eval_sets
+  artifacts_dir: artifacts
+  images_dir: artifacts/images
+  crops_dir: artifacts/crops
+  parsed_dir: artifacts/parsed
+  index_dir: artifacts/index
+  results_dir: results
+
+models:
+  patram_model_id: bharatgenai/Patram1.5-7B
+  embedder_model_id: BAAI/bge-m3
+  fallback_embedder_model_id: intfloat/multilingual-e5-large
+  reranker_model_id: BAAI/bge-reranker-v2-m3
+  max_context_tokens: 32768
+  # Inference backend: auto | vllm | transformers | mock
+  backend: mock
+  dtype: bfloat16
+  tensor_parallel_size: 1
+  temperature: 0.0
+  max_new_tokens: 1024
+
+ingestion:
+  dpi: 200
+  # Reader: patram | baseline
+  reader: patram
+  # Output format: markdown | html | json | adaptive
+  format: adaptive
+  # Parsing mode: whole_page | cropped
+  parsing_mode: cropped
+  # Layout detector for cropped mode: auto | doclayout_yolo | surya | heuristic
+  layout_detector: auto
+  # Privacy-at-the-source: redact PII during page reading before logs/index
+  privacy_mode: false
+  # Local deterministic simulation mode for 8GB RAM dev machines
+  mock: true
+  # Image sharpness threshold (Laplacian variance) for legibility heuristic
+  blur_threshold_partly: 120.0
+  blur_threshold_illegible: 45.0
+
+retrieval:
+  # Chunking strategy: fixed | structure_aware | multi_vector
+  chunking: multi_vector
+  chunk_size: 512
+  chunk_overlap: 64
+  # Cross-lingual strategy: direct_multilingual | hybrid_translate
+  cross_lingual_strategy: hybrid_translate
+  top_k: 5
+  top_k_pages: 3
+  bm25_weight: 0.45
+  dense_weight: 0.55
+  use_reranker: true
+  rrf_k: 60
+
+qa:
+  # Answering mode: text_only | vision_verify
+  mode: vision_verify
+  max_vision_pages: 3
+  abstention_enabled: true
+  strict_citations: true
+  min_retrieval_score: 0.12
+
+evaluation:
+  eval_file: data/eval_sets/patram_eval_set.jsonl
+  output_json: results/latest_eval.json
+  output_md: results/latest_summary.md
+  # Axes automatically ablated by src/evaluation/run_eval.py
+  ablation_axes:
+    - reader
+    - format
+    - parsing_mode
+    - chunking
+    - qa_mode
+    - cross_lingual_strategy

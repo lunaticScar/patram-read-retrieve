@@ -1,0 +1,160 @@
+{
+  "doc_id": "Acme_India_FY25_Report",
+  "pages": [
+    {
+      "page_number": 1,
+      "dominant_type": "prose",
+      "text_hint": "Executive summary strategic highlights carbon intensity sustainability governance policy",
+      "baseline_text": "Acme India Technologies FY25 Annual Report. Consolidated revenue Rs 1,680 Cr in FY25 (+19.2% YoY). Underwriting turnaround improved from 48 hours to 3.4 hours. Scope 2 carbon intensity reduction target is 28% relative to FY22 baseline by March 2027. Renewable energy powers 64% of Bengaluru and Pune inference clusters.",
+      "blocks": [
+        {
+          "block_type": "prose",
+          "legibility_status": "clear",
+          "summary": "Executive summary: FY25 consolidated revenue Rs 1,680 Cr (+19.2% YoY), 28% Scope 2 carbon intensity reduction target vs FY22 baseline, 64% renewable energy.",
+          "markdown": "# Strategic Highlights (FY25)\n\n- Consolidated revenue reached **Rs 1,680 Cr** (+19.2% YoY).\n- Manual underwriting turnaround dropped from **48 hours** to **3.4 hours**.\n- **Carbon Target:** Reduce Scope 2 carbon intensity by **28%** vs FY22 baseline by March 2027.\n- Renewable energy powers **64%** of Bengaluru and Pune inference clusters.\n- Governance: Annual SOC 2 Type II and ISO-27001 audits passed with zero critical non-conformities.",
+          "keywords": [
+            "revenue",
+            "carbon",
+            "scope 2",
+            "renewable",
+            "turnaround",
+            "iso-27001",
+            "fy25"
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "dominant_type": "table",
+      "text_hint": "Table Region FY24 FY25 YoY Growth EBITDA Margin North South East West Revenue",
+      "baseline_text": "Table 2.1 Regional Performance Region FY24 FY25 Growth EBITDA Margin North 412 513 24.6 89.2 17.4 South 495 562 13.5 109.0 19.4 West 338 396 17.2 64.1 16.2 East 164 209 27.4 31.8 15.2 Total 1409 1680 19.2 294.1 17.5",
+      "blocks": [
+        {
+          "block_type": "table",
+          "legibility_status": "clear",
+          "summary": "Table 2.1 Regional Revenue & EBITDA Breakdown (FY24 vs FY25): North Region +24.6% net revenue growth (Rs 513 Cr), South Region 19.4% EBITDA margin (Rs 109.0 Cr), East Region +27.4% growth, Total Rs 1,680 Cr (+19.2%).",
+          "html": "<table><thead><tr><th rowspan='2'>Region</th><th colspan='3'>Net Revenue (INR Cr)</th><th colspan='2'>Profitability</th></tr><tr><th>FY24</th><th>FY25</th><th>YoY Growth</th><th>EBITDA (Cr)</th><th>EBITDA Margin</th></tr></thead><tbody><tr><td>North Region</td><td>412</td><td>513</td><td>+24.6%</td><td>89.2</td><td>17.4%</td></tr><tr><td>South Region</td><td>495</td><td>562</td><td>+13.5%</td><td>109.0</td><td>19.4%</td></tr><tr><td>West Region</td><td>338</td><td>396</td><td>+17.2%</td><td>64.1</td><td>16.2%</td></tr><tr><td>East Region</td><td>164</td><td>209</td><td>+27.4%</td><td>31.8</td><td>15.2%</td></tr><tr><td>Total</td><td>1,409</td><td>1,680</td><td>+19.2%</td><td>294.1</td><td>17.5%</td></tr></tbody></table>",
+          "markdown": "| Region | FY24 (Cr) | FY25 (Cr) | YoY Growth | EBITDA (Cr) | EBITDA Margin |\n|---|---:|---:|---:|---:|---:|\n| North Region | 412 | 513 | +24.6% | 89.2 | 17.4% |\n| South Region | 495 | 562 | +13.5% | 109.0 | 19.4% |\n| West Region | 338 | 396 | +17.2% | 64.1 | 16.2% |\n| East Region | 164 | 209 | +27.4% | 31.8 | 15.2% |\n| Total | 1,409 | 1,680 | +19.2% | 294.1 | 17.5% |",
+          "keywords": [
+            "north region",
+            "south region",
+            "east region",
+            "west region",
+            "revenue growth",
+            "ebitda margin",
+            "fy25",
+            "24.6%",
+            "19.4%"
+          ],
+          "bbox": [
+            64,
+            240,
+            1140,
+            860
+          ]
+        },
+        {
+          "block_type": "prose",
+          "legibility_status": "clear",
+          "summary": "Analytical notes explaining North Region BFSI growth and South Region peak EBITDA margin.",
+          "markdown": "- North Region achieved **+24.6%** net revenue growth due to BFSI AI contracts.\n- South Region maintained the highest EBITDA margin at **19.4%** (INR 109.0 Cr).\n- East Region grew fastest in percentage terms (**+27.4%**).",
+          "keywords": [
+            "north region",
+            "south region",
+            "east region",
+            "ebitda",
+            "margin"
+          ],
+          "bbox": [
+            64,
+            900,
+            1140,
+            1220
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 3,
+      "dominant_type": "chart",
+      "text_hint": "Figure 3.1 Quarterly Enterprise Cloud Margin Q1 Q2 Q3 Q4 ISO-27001 audit seal stamp",
+      "baseline_text": "Figure 3.1 FY25 Quarterly Enterprise Cloud Margin. Audit Attestation and Certification completed for Q4 FY25.",
+      "blocks": [
+        {
+          "block_type": "chart",
+          "legibility_status": "clear",
+          "summary": "Bar chart of FY25 quarterly enterprise cloud margin: Q1 22.4%, Q2 25.1%, Q3 28.6%, Q4 31.8% peak after adaptive GPU routing cut inference cost by 22%.",
+          "markdown": "### Figure 3.1 — FY25 Quarterly Enterprise Cloud Margin (%)\n- Q1 FY25: 22.4%\n- Q2 FY25: 25.1%\n- Q3 FY25: 28.6%\n- Q4 FY25: 31.8%",
+          "chart_callout_note": "CHART CALLOUT: Q4 Enterprise Margin peaked at 31.8% after adaptive GPU routing cut per-page inference cost by 22%.",
+          "visual_qa_fact": "Q4 Enterprise Margin peaked at 31.8% after adaptive GPU routing cut per-page inference cost by 22%.",
+          "vision_only_fact": true,
+          "keywords": [
+            "cloud margin",
+            "q4",
+            "fy25",
+            "31.8%",
+            "22%",
+            "gpu routing"
+          ],
+          "bbox": [
+            85,
+            260,
+            1145,
+            1020
+          ]
+        },
+        {
+          "block_type": "stamp",
+          "legibility_status": "clear",
+          "summary": "ISO-27001 APPROVED circular audit compliance seal code IND-2025-Q4.",
+          "markdown": "Audit Attestation: Independent controls verification completed for Q4 FY25.",
+          "chart_callout_note": "Circular Red Audit Seal reads: ISO-27001 APPROVED | SEAL: IND-2025-Q4.",
+          "visual_qa_fact": "The ISO-27001 approved circular compliance seal code is IND-2025-Q4.",
+          "vision_only_fact": true,
+          "keywords": [
+            "iso-27001",
+            "seal",
+            "stamp",
+            "certificate code",
+            "ind-2025-q4"
+          ],
+          "bbox": [
+            780,
+            1120,
+            1080,
+            1410
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 4,
+      "dominant_type": "table",
+      "text_hint": "Legacy tax settlement annexure FY2018-19 tribunal waiver schedule",
+      "baseline_text": "HISTORICAL TAX SETTLEMENT TS-2018-01 Assessed Dues Rs 1?.4 Cr Final Settlement Waiver Code TS-WAIV3R-2019-??1",
+      "blocks": [
+        {
+          "block_type": "table",
+          "legibility_status": "illegible",
+          "summary": "Blurred historical tax settlement schedule (FY2018-19) with illegible tribunal reference numbers and waiver code.",
+          "markdown": "[ILLEGIBLE] Legacy Tax Settlement Schedule (FY2018-19). Tribunal settlement waiver code and assessed dues cannot be read reliably.",
+          "html": "<table><tr><th>Item</th><th>Status</th></tr><tr><td>Tax Settlement Waiver Code</td><td>[ILLEGIBLE]</td></tr></table>",
+          "keywords": [
+            "tax settlement",
+            "waiver code",
+            "fy2018-19",
+            "tribunal",
+            "annexure"
+          ],
+          "bbox": [
+            80,
+            260,
+            1160,
+            1160
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "doc_id": "Vendor_Tax_Invoice_2025",
+  "pages": [
+    {
+      "page_number": 1,
+      "dominant_type": "form",
+      "text_hint": "Tax Invoice INV-2025-884 GSTIN Bill To Due Date Subtotal Amount Due Authorized Contact",
+      "baseline_text": "TAX INVOICE INV-2025-884 Due Date 15 May 2025 GSTIN 27AABCV4512K1Z5 Contact Person: Rohan Kulkarni Phone: +91 98201 44567 Email: rohan.kulkarni@example-vendor.in PAN: ABCDE1234F Address: 42 MG Road, Indiranagar, Bengaluru 560038 Subtotal Rs 12,56,356 GST 18% Rs 2,26,144 Total Amount Due Rs 14,82,500",
+      "blocks": [
+        {
+          "block_type": "form",
+          "legibility_status": "clear",
+          "summary": "Tax Invoice INV-2025-884 from Vertex Cloud Infra Pvt. Ltd., GSTIN 27AABCV4512K1Z5, Due Date 15 May 2025, Total Amount Due Rs 14,82,500 (Subtotal Rs 12,56,356 + 18% GST Rs 2,26,144).",
+          "json_payload": {
+            "document_type": "tax_invoice",
+            "legibility_status": "clear",
+            "fields": {
+              "Invoice No": "INV-2025-884",
+              "Invoice Date": "15 Apr 2025",
+              "Due Date": "15 May 2025",
+              "PO Number": "PO-ACME-4412",
+              "GSTIN": "27AABCV4512K1Z5",
+              "Contact Person": "Rohan Kulkarni",
+              "Phone": "+91 98201 44567",
+              "Email": "rohan.kulkarni@example-vendor.in",
+              "PAN": "ABCDE1234F",
+              "Address": "42 MG Road, Indiranagar, Bengaluru 560038",
+              "Subtotal": "Rs 12,56,356",
+              "GST (18%)": "Rs 2,26,144",
+              "Total Amount Due": "Rs 14,82,500"
+            },
+            "line_items": [
+              {
+                "description": "Dedicated H100 OCR 3.0 Cluster (Apr)",
+                "qty": 2,
+                "unit_price": "4,50,000",
+                "amount": "9,00,000"
+              },
+              {
+                "description": "Multilingual Embedding & Index Hosting",
+                "qty": 1,
+                "unit_price": "2,40,000",
+                "amount": "2,40,000"
+              },
+              {
+                "description": "24x7 Enterprise SLA Support",
+                "qty": 1,
+                "unit_price": "1,16,356",
+                "amount": "1,16,356"
+              }
+            ]
+          },
+          "markdown": "- Invoice No: INV-2025-884\n- Due Date: 15 May 2025\n- GSTIN: 27AABCV4512K1Z5\n- Contact Person: Rohan Kulkarni\n- Phone: +91 98201 44567\n- Email: rohan.kulkarni@example-vendor.in\n- PAN: ABCDE1234F\n- Address: 42 MG Road, Indiranagar, Bengaluru 560038\n- Total Amount Due: Rs 14,82,500",
+          "keywords": [
+            "invoice",
+            "inv-2025-884",
+            "total amount due",
+            "14,82,500",
+            "gstin",
+            "due date",
+            "15 may 2025"
+          ],
+          "bbox": [
+            64,
+            180,
+            1176,
+            1140
+          ]
+        }
+      ]
+    },
+    {
+      "page_number": 2,
+      "dominant_type": "stamp",
+      "text_hint": "Delivery receipt acknowledgment INV-2025-884 courier seal reference",
+      "baseline_text": "Delivery Receipt INV-2025-884 Courier Seal Reference ID CR-BLR-8842?-X?",
+      "blocks": [
+        {
+          "block_type": "stamp",
+          "legibility_status": "partly_blurred",
+          "summary": "Delivery acknowledgment for INV-2025-884 with partly blurred courier seal reference ID.",
+          "markdown": "Courier Seal Reference ID: [ILLEGIBLE] (partly blurred carbon copy).",
+          "keywords": [
+            "courier seal",
+            "delivery receipt",
+            "reference id",
+            "gate pass",
+            "inv-2025-884"
+          ],
+          "bbox": [
+            110,
+            460,
+            1090,
+            840
+          ]
+        }
+      ]
+    }
+  ]
+}
